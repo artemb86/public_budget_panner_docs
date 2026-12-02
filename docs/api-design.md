@@ -260,6 +260,14 @@
       "goal_type": "period_need",
       "goal_amount": 3000000,
       "balance": 1250000
+    },
+    {
+      "id": "uuid-2",
+      "name": "Транспорт",
+      "priority": "secondary",
+      "goal_type": "period_need",
+      "goal_amount": 3500000,
+      "balance": 500000
     }
   ]
 }
@@ -325,6 +333,12 @@ Backend проверяет:
       "balance_before": 1250000,
       "allocated_amount": 1750000,
       "balance_after": 3000000
+    },
+    {
+      "envelope_id": "uuid-2",
+      "balance_before": 500000,
+      "allocated_amount": 3250000,
+      "balance_after": 3750000
     }
   ],
   "replayed": false
