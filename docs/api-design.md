@@ -250,7 +250,7 @@
 ```json
 {
   "financial_revision": 12,
-  "total_balance": 4500000,
+  "total_balance": 1750000,
   "active_envelope_ids": ["uuid-1", "uuid-2"],
   "envelopes": [
     {
@@ -290,7 +290,7 @@
     {
       "envelope_id": "uuid-2",
       "balance_before": 500000,
-      "allocated_amount": 1500000,
+      "allocated_amount": 3250000,
       "excluded": false
     }
   ]
@@ -318,7 +318,7 @@ Backend проверяет:
   "income_amount": 5000000,
   "created_at": "2026-12-02T10:00:00Z",
   "financial_revision": 13,
-  "total_balance": 9500000,
+  "total_balance": 6750000,
   "items": [
     {
       "envelope_id": "uuid-1",
