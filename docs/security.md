@@ -35,7 +35,7 @@
 ## 4. CSRF, CORS и браузерные заголовки
 
 - Все изменяющие cookie-authenticated запросы требуют CSRF token и проверки Origin/Referer согласно Django CSRF middleware.
-- CSRF token выдаётся отдельным endpoint и передаётся frontend в согласованном заголовке; точное имя заголовка задаётся API implementation.
+- CSRF token выдаётся через `GET /auth/csrf/` и передаётся frontend в заголовке `X-CSRFToken`, как определено в `api-design.md`.
 - CORS не заменяет CSRF. Предпочтителен single-origin deployment; cross-origin credentials не нужны для MVP.
 - Разрешённые hosts задаются явно. `DEBUG=False` в production.
 - Включить Content-Security-Policy с минимально необходимыми источниками; не использовать `unsafe-eval`, избегать `unsafe-inline` через nonce/hash если это поддерживает сборка.
