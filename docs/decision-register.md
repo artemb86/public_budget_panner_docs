@@ -93,6 +93,7 @@
 - Docker Compose для MVP; Kubernetes, Redis, Celery, микросервисы, GraphQL, JWT, CQRS/event sourcing не вводятся без отдельной причины.
 - GitLab CI/CD — основной pipeline; публичный GitHub-репозиторий содержит только документацию.
 - Backend — единственный владелец финансовой логики и авторизации.
+- Django-конфигурация находится в пакете верхнего уровня `config/`, а три функциональных Django-приложения группируются в обычном Python-пакете `modules/`: `modules.accounts`, `modules.envelopes`, `modules.finance`. Ответственность приложений и правила импортов зафиксированы в `architecture.md`.
 
 ## 10. Разрешение противоречий
 
